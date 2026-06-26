@@ -24,6 +24,11 @@ router.get('/me', verifyToken, getUser, (req, res) => {
     res.json({message: "GET ME"});
 })
 
+router.get('/hellow', verifyToken, getUser, (req, res) => {
+    res.json({message: "Hello "});
+})
+
+
 
 // POST /api/auth/register
 // router.post('/register', registerUser);
